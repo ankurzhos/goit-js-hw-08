@@ -88,6 +88,7 @@ ulElem.insertAdjacentHTML('afterbegin', markup);
 ulElem.addEventListener('click', function (event) {
   event.preventDefault();
   const liElem = event.target.dataset.source;
+  if (!liElem) return;
 
   const instance = basicLightbox.create(`
     <img src=${liElem} />
